@@ -26,4 +26,12 @@ document.addEventListener('DOMContentLoaded', () => {
       gtag('event', 'generate_lead', { source: 'contact', transport_type: 'beacon' });
     });
   }
+
+  // Analytics: funders enquiry form
+  const funderForm = document.getElementById('funder-form');
+  if (funderForm && window.gtag) {
+    funderForm.addEventListener('submit', () => {
+      gtag('event', 'generate_lead', { source: 'funders', transport_type: 'beacon' });
+    });
+  }
 });

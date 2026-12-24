@@ -332,3 +332,6 @@ textarea{ resize: vertical; min-height: 130px; }
 .mt-0{ margin-top:0; }
 .max-prose{ max-width: 70ch; }
 .small{ font-size: 0.86rem; color: var(--ink-faint); }
+
+.section-navy label{ color:#fff; }
+.section-navy a{ color:#6FD3DF; }
