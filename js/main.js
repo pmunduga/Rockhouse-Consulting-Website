@@ -34,4 +34,12 @@ document.addEventListener('DOMContentLoaded', () => {
       gtag('event', 'generate_lead', { source: 'funders', transport_type: 'beacon' });
     });
   }
+
+  // Analytics: nonprofit interest form
+  const interestForm = document.getElementById('interest-form');
+  if (interestForm && window.gtag) {
+    interestForm.addEventListener('submit', () => {
+      gtag('event', 'generate_lead', { source: 'nonprofit_interest', transport_type: 'beacon' });
+    });
+  }
 });
